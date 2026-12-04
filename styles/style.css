@@ -1,15 +1,55 @@
 /* Siempre en la línea 1 del archivo CSS */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
 
+/* ===== Reinicio general ===== */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-:root{
+/* ===== Variables de color ===== */
+:root {
     --GrisOscuro: #303030;
     --NaranjaVibrante: #ff6309;
     --Blanco: #ffffff;
     --GrisClaro: #e0e0ee;
+}
+
+/* ===== Estilos base ===== */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--Blanco);
+    color: var(--GrisOscuro);
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ===== Encabezado ===== */
+header {
+    background-color: var(--GrisOscuro);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: block;
+    height: 40px;
+    width: auto;
+}
+
+.icono-busqueda {
+    display: block;
+    height: 24px;
+    width: auto;
+}
+
+/* ===== Título ===== */
+h2 {
+    color: var(--NaranjaVibrante);
+    padding: 20px 40px;
 }
