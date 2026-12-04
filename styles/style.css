@@ -23,10 +23,6 @@ body {
     color: var(--GrisOscuro);
 }
 
-img {
-    max-width: 100%;
-}
-
 /* ===== Encabezado ===== */
 header {
     background-color: var(--GrisOscuro);
@@ -48,8 +44,41 @@ header {
     width: auto;
 }
 
-/* ===== Título ===== */
-h2 {
-    color: var(--NaranjaVibrante);
-    padding: 20px 40px;
+/* ===== Hero ===== */
+.hero {
+    background-image: url('../assets/images/background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 80vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 20px 60px 40px;
+}
+
+.hero-content {
+    max-width: 500px;
+    color: var(--Blanco);
+}
+
+.hero-content h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 64px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: var(--NaranjaVibrante);
+    color: var(--Blanco);
+    font-family: 'Oswald', sans-serif;
+    text-decoration: none;
+    padding: 12px 30px;
 }
