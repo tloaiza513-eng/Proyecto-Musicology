@@ -1,0 +1,15 @@
+/* Siempre en la línea 1 del archivo CSS */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --GrisOscuro: #303030;
+    --NaranjaVibrante: #ff6309;
+    --Blanco: #ffffff;
+    --GrisClaro: #e0e0ee;
+}
