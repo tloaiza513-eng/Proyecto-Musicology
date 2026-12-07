@@ -1,14 +1,13 @@
 /* Siempre en la línea 1 del archivo CSS */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
 
-/* ===== Reinicio general ===== */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* ===== Variables de color ===== */
+
 :root {
     --GrisOscuro: #303030;
     --NaranjaVibrante: #ff6309;
@@ -16,14 +15,13 @@
     --GrisClaro: #e0e0ee;
 }
 
-/* ===== Estilos base ===== */
+
 body {
     font-family: 'Montserrat', sans-serif;
     background-color: var(--Blanco);
     color: var(--GrisOscuro);
 }
 
-/* ===== Encabezado ===== */
 header {
     background-color: var(--GrisOscuro);
     padding: 15px 40px;
@@ -44,7 +42,6 @@ header {
     width: auto;
 }
 
-/* ===== Hero ===== */
 .hero {
     background-image: url('../assets/images/background.png');
     background-size: cover;
@@ -131,4 +128,69 @@ header {
 
 .card-info p {
     line-height: 1.5;
+}
+.pricing {
+    background-color: var(--GrisOscuro);
+    color: var(--Blanco);
+    padding: 60px 20px;
+}
+
+.pricing h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.pricing > p {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.pricing-card {
+    background-color: var(--NaranjaVibrante);
+    width: 300px;
+    padding: 30px 25px;
+    border-radius: 6px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+.medalla {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+.pricing-card h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 28px;
+}
+
+.pricing-card p {
+    line-height: 1.5;
+}
+
+.precio {
+    background-color: var(--GrisOscuro);
+    color: var(--Blanco);
+    font-family: 'Oswald', sans-serif;
+    text-decoration: none;
+    text-align: center;
+    width: 100%;
+    padding: 12px 0;
+    border-radius: 4px;
 }
